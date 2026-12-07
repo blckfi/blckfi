@@ -1,7 +1,7 @@
 <div align="center">
 <img src="./assets/1f44b.gif" width="64" height="64" />
   
-# Hi there, I'm fjotas
+# Hi there, I'm blck
 
 **Developer · Designer · Tech Enthusiast**
 
